@@ -1,4 +1,4 @@
-🏋️ GymDoc AI - Documentação para sistemas de academia
+ e🏋️ GymDoc AI - Documentação para sistemas de academia
 
 ## Objetivo
 
